@@ -56,6 +56,15 @@ export interface Repayment {
   date: string
   method: string
 }
+export interface AccountEntry {
+  id: string
+  type: 'Income' | 'Expense'
+  category: string
+  amount: number
+  date: string
+  description: string
+  method: string
+}
 
 export const initialMembers: Member[] = [
   { id: 'RM-1024', name: 'Anita Kumari', phone: '+91 98765 43210', address: '12, Lake View Road, Chennai', joinedAt: '2024-02-14', status: 'Active', initials: 'AK' },
@@ -85,4 +94,10 @@ export const initialRepayments: Repayment[] = [
   { id: 'RP-7104', loanId: 'LN-2048', memberId: 'RM-1024', amount: 2500, date: '2024-12-10', method: 'UPI' },
   { id: 'RP-7103', loanId: 'LN-2047', memberId: 'RM-1023', amount: 2000, date: '2024-12-09', method: 'Cash' },
   { id: 'RP-7102', loanId: 'LN-2045', memberId: 'RM-1021', amount: 2000, date: '2024-12-08', method: 'UPI' },
+]
+
+export const initialAccountEntries: AccountEntry[] = [
+  { id: 'AC-4004', type: 'Expense', category: 'Meeting', amount: 1200, date: '2024-12-09', description: 'December group meeting refreshments', method: 'UPI' },
+  { id: 'AC-4003', type: 'Income', category: 'Interest', amount: 850, date: '2024-12-08', description: 'Loan interest received', method: 'Cash' },
+  { id: 'AC-4002', type: 'Expense', category: 'Operations', amount: 500, date: '2024-12-06', description: 'Ledger book and stationery', method: 'Cash' },
 ]
